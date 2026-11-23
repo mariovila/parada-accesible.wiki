@@ -1,8 +1,39 @@
-# Parada de autobús accesible
+# Grupo 4 (UVigo): Parada de autobús accesible
 
-Práctica 1 de Novas Arquitecturas e Paradigmas IoT: arquitectura de Cloud Computing con Node-RED y MQTT.
+| | |
+|---|---|
+| **Nombre del grupo** | Grupo 4 (Grupos UVigo) |
+| **Nombre de la solución IoT** | Parada de autobús accesible |
 
-Una persona ciega o en silla de ruedas lleva una baliza en el bastón o en la silla. La parada la detecta, anuncia por voz los autobuses que vienen y avisa al que el usuario elige, que al llegar hace sonar un zumbador en la puerta o despliega la rampa.
+## Miembros del grupo y roles
+
+| Miembro | Rol |
+|---|---|
+| Pablo Germán Perera Mouron | CEO. Coordinación del proyecto |
+| Mario Vila Comesaña | Arquitectura e integración de servicios |
+| Manuel Diz Folgar | Desarrollo de software y hardware |
+
+## Idea del proyecto
+
+Una parada de autobús pensada para personas ciegas o en silla de ruedas. El usuario lleva un dispositivo pequeño en el bastón o en la silla, y la parada lo detecta, le dice por voz qué autobuses vienen y le deja elegir el suyo con un mando giratorio. El sistema avisa a ese autobús, que al llegar hace sonar un zumbador en la puerta o despliega la rampa, según la ayuda que necesite la persona.
+
+## Sensores y actuadores requeridos
+
+Salen del kit Keyestudio 48 en 1, salvo el altavoz.
+
+| Tipo | Componente | Dónde | Para qué |
+|---|---|---|---|
+| Sensor | Rotary encoder (kit 37) | Parada | El usuario recorre las líneas y pulsa para elegir |
+| Sensor | Ultrasonidos HC-SR04 (kit 46) | Parada | Detecta cuándo un vehículo se detiene y cuándo se va |
+| Sensor | Pulsador (kit 7) | Autobús | El conductor confirma que la persona ha subido |
+| Actuador | LCD 0802 (kit 47) | Autobús | Muestra parada, línea y tipo de asistencia |
+| Actuador | Zumbador activo (kit 5) | Autobús | Suena en la puerta para guiar al usuario con bastón |
+| Actuador | Servo 9G (kit 45) | Autobús | Despliega y recoge la rampa |
+| Actuador | Altavoz (externo) | Parada | Dice los autobuses y los avisos por voz |
+
+Controladores: una Raspberry Pi en la parada y dos ESP32, uno en el autobús y otro en el dispositivo del usuario, que emite una baliza BLE.
+
+## Práctica 1: arquitectura de Cloud Computing con Node-RED y MQTT
 
 | Punto del ejercicio | Página |
 |---|---|
@@ -11,13 +42,14 @@ Una persona ciega o en silla de ruedas lleva una baliza en el bastón o en la si
 | 3. Dashboard con Dashboard 2.0 | [Dashboard](Dashboard) |
 | 4. Integración de Open Weather Map | [Open Weather Map](Open-Weather-Map) |
 
-## Cómo arrancarlo en GitHub Codespaces
+### Cómo arrancarlo en GitHub Codespaces
 
 1. En el repositorio, botón Code, pestaña Codespaces, Create codespace on main.
 2. En el terminal del codespace:
 
 ```bash
 npm install -g --unsafe-perm node-red
+cd "1_flujos_node-red (Manuel)"
 (cd datos_nodered && npm install)
 node-red --userDir ./datos_nodered
 ```
@@ -25,6 +57,6 @@ node-red --userDir ./datos_nodered
 3. En la pestaña Ports, abre en el navegador la dirección del puerto 1880. Es el editor de Node-RED.
 4. Añade `/dashboard` al final de esa dirección para ver el dashboard. Desde él se hace toda la prueba con botones.
 
-Los flujos están en `datos_nodered/flows.json` y los pasos de cada prueba en el `README.md` del repositorio.
+Los flujos están en `datos_nodered/flows.json` y los pasos de cada prueba en el `README.md` de esa carpeta.
 
 ![Dashboard con una solicitud de la línea C15 en curso](img/dashboard_ej3.png)
