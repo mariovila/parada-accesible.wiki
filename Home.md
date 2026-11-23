@@ -17,7 +17,7 @@
 
 Una parada de autobús pensada para personas ciegas o en silla de ruedas. El usuario lleva un dispositivo pequeño en el bastón o en la silla, y la parada lo detecta, le dice por voz qué autobuses vienen y le deja elegir el suyo con un mando giratorio. El sistema avisa a ese autobús, que al llegar hace sonar un zumbador en la puerta o despliega la rampa, según la ayuda que necesite la persona.
 
-## Sensores y actuadores requeridos
+## Sensores, actuadores y placas requeridos
 
 Salen del kit Keyestudio 48 en 1, salvo el altavoz.
 
@@ -31,7 +31,13 @@ Salen del kit Keyestudio 48 en 1, salvo el altavoz.
 | Actuador | Servo 9G (kit 45) | Autobús | Despliega y recoge la rampa |
 | Actuador | Altavoz (externo) | Parada | Dice los autobuses y los avisos por voz |
 
-Controladores: una Raspberry Pi en la parada y dos ESP32, uno en el autobús y otro en el dispositivo del usuario, que emite una baliza BLE.
+Placas a las que se conectan:
+
+| Placa | Cantidad | Dónde | Para qué |
+|---|---|---|---|
+| Raspberry Pi | 1 | Parada | Hace de gateway: lee el rotary encoder y el ultrasonidos, maneja el altavoz, recibe la baliza BLE del usuario y se comunica con la nube por MQTT |
+| ESP32 | 1 | Autobús | Lee el pulsador y maneja el LCD, el zumbador y el servo. Se comunica con la nube por MQTT a través de Wi-Fi |
+| ESP32 | 1 | Dispositivo del usuario (bastón o silla) | Emite una baliza BLE con el tipo de asistencia que necesita la persona |
 
 ## Práctica 1: arquitectura de Cloud Computing con Node-RED y MQTT
 
