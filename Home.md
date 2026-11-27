@@ -67,16 +67,12 @@ Los flujos están en `datos_nodered/flows.json` y los pasos de cada prueba en el
 
 ![Dashboard con una solicitud de la línea C15 en curso](img/dashboard_ej3.png)
 
-## Práctica 2: diseño e integración de nodos iot en arquitectura Cloud Computing basada en Node-RED
-
-
-Deseño e Integración dos Nodos IoT nunha Arquitectura de Cloud
-Computing Baseada en Node-RED
+## Práctica 2: diseño e integración de los nodos IoT en la arquitectura de Cloud Computing basada en Node-RED
 
 | Punto del ejercicio | Página |
 |---|---|
-| 1. Modelado de componentes en Fritzing | [Diseño del hardware](hardware-fritzing) |
-| 2. Contrucción de nodos iot | [algo2](algo2) |
-| 3. Conexion de cada nodo con Node-Red a través de MQTT | [algo3](algo3) |
-| 4. Desarollo de código | [algo4](algo4) |
-| 5. Fotografias de nodos IoT construidos en punto 2 | [algo5](algo5) |
+| 1. Modelado de los nodos en Fritzing | [Diseño del hardware](hardware-fritzing) |
+| 2. Construcción de los nodos IoT | [Construcción de los nodos](Construcción-de-los-nodos) |
+| 3. Conexión de cada nodo con Node-RED a través de MQTT | [Conexión por MQTT](Conexión-por-MQTT) |
+| 4. Control de los actuadores desde el dashboard | [Control de actuadores](Control-de-actuadores) |
+| 5. Fotografías de los nodos y código fuente | [Fotografías y código](Fotografías-y-código) |
