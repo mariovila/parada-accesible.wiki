@@ -66,3 +66,17 @@ node-red --userDir ./datos_nodered
 Los flujos están en `datos_nodered/flows.json` y los pasos de cada prueba en el `README.md` de esa carpeta.
 
 ![Dashboard con una solicitud de la línea C15 en curso](img/dashboard_ej3.png)
+
+## Práctica 2: diseño e integración de nodos iot en arquitectura Cloud Computing basada en Node-RED
+
+
+Deseño e Integración dos Nodos IoT nunha Arquitectura de Cloud
+Computing Baseada en Node-RED
+
+| Punto del ejercicio | Página |
+|---|---|
+| 1. Modelado de componentes en Fritzing | [Diseño del hardware](hardware-fritzing) |
+| 2. Contrucción de nodos iot | [algo2](algo2) |
+| 3. Conexion de cada nodo con Node-Red a través de MQTT | [algo3](algo3) |
+| 4. Desarollo de código | [algo4](algo4) |
+| 5. Fotografias de nodos IoT construidos en punto 2 | [algo5](algo5) |
