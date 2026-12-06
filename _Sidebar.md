@@ -16,3 +16,8 @@
 - [3. Conexión por MQTT](Conexión-por-MQTT)
 - [4. Control de actuadores](Control-de-actuadores)
 - [5. Fotografías y código](Fotografías-y-código)
+
+**Práctica 3**
+
+- [1. Cloudlet](Cloudlet)
+- [2. Dashboard del Cloudlet](Dashboard-del-Cloudlet)

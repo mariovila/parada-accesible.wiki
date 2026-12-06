@@ -76,3 +76,10 @@ Los flujos están en `datos_nodered/flows.json` y los pasos de cada prueba en el
 | 3. Conexión de cada nodo con Node-RED a través de MQTT | [Conexión por MQTT](Conexión-por-MQTT) |
 | 4. Control de los actuadores desde el dashboard | [Control de actuadores](Control-de-actuadores) |
 | 5. Fotografías de los nodos y código fuente | [Fotografías y código](Fotografías-y-código) |
+
+## Práctica 3: rediseño de la arquitectura para Edge Computing
+
+| Punto del ejercicio | Página |
+|---|---|
+| 1. Despliegue de un Cloudlet con Node-RED y un broker MQTT | [Cloudlet](Cloudlet) |
+| 2. Dashboard del Cloudlet para controlar los actuadores | [Dashboard del Cloudlet](Dashboard-del-Cloudlet) |
