@@ -83,3 +83,13 @@ Los flujos están en `datos_nodered/flows.json` y los pasos de cada prueba en el
 |---|---|
 | 1. Despliegue de un Cloudlet con Node-RED y un broker MQTT | [Cloudlet](Cloudlet) |
 | 2. Dashboard del Cloudlet para controlar los actuadores | [Dashboard del Cloudlet](Dashboard-del-Cloudlet) |
+
+## Práctica 4: rediseño de la arquitectura para Fog Computing
+
+| Punto del ejercicio | Página |
+|---|---|
+| 1. Despliegue del dispositivo Fog (Raspberry Pi) con Node-RED y Mosquitto | [Dispositivo Fog](Dispositivo-Fog) |
+| 2. Dashboard del dispositivo Fog para controlar los actuadores | [Dashboard del Fog](Dashboard-del-Fog) |
+| 3. Nodos IoT: primero el Fog y, si no responde, el Cloudlet | [Dispositivo Fog, punto 6](Dispositivo-Fog#6-los-nodos-iot-primero-el-fog-y-si-no-el-cloudlet) |
+| Fog activo y Cloudlet en reserva, con los mismos flujos y Open Weather Map | [Dispositivo Fog, punto 4](Dispositivo-Fog#4-fog-activo-y-cloudlet-en-reserva) |
+| Prueba: el Fog cae a mitad de una solicitud | [Dispositivo Fog, prueba 2](Dispositivo-Fog#prueba-2-el-fog-cae-a-mitad-de-una-solicitud) |

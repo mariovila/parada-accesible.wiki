@@ -21,3 +21,8 @@
 
 - [1. Cloudlet](Cloudlet)
 - [2. Dashboard del Cloudlet](Dashboard-del-Cloudlet)
+
+**Práctica 4**
+
+- [1. Dispositivo Fog](Dispositivo-Fog)
+- [2. Dashboard del Fog](Dashboard-del-Fog)
