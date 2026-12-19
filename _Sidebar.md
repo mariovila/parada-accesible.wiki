@@ -26,3 +26,7 @@
 
 - [1. Dispositivo Fog](Dispositivo-Fog)
 - [2. Dashboard del Fog](Dashboard-del-Fog)
+
+**Proyecto final**
+
+- [Parada accesible](Proyecto-final)
